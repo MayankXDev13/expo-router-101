@@ -9,8 +9,10 @@ export default function Index() {
       <Link href={"/details"}>Go to Details</Link>
       <Link href={"/overview"}>Go to Overview</Link>
       <Link href={"/overview/user"}>Go to Overview/User</Link>
-      <Link href={"/user/1234"}>Go userId Page</Link>
+      <Link href={"/user/123/profile/678"}>Go userId Page</Link>
       <Link href={"/product/0909090"}> Go Product Id Page</Link>
+      <Link href={"/docs/router/hello"}>Go to docs</Link>
+     
     </View>
   );
 }

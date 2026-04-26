@@ -2,15 +2,16 @@ import { StyleSheet, Text, View } from 'react-native'
 import React from 'react'
 import { useLocalSearchParams } from 'expo-router'
 
-const UserIdPage = () => {
-    const {userId} = useLocalSearchParams()
+const DocsSlugPage = () => {
+    const {slug} = useLocalSearchParams()
+    const routes = slug.join(",")
   return (
     <View>
-      <Text>UserIdPage {userId}</Text>
+      <Text>DocsSlugPage {routes}</Text>
     </View>
   )
 }
 
-export default UserIdPage
+export default DocsSlugPage
 
 const styles = StyleSheet.create({})
