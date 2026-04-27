@@ -12,7 +12,8 @@ export default function Index() {
       <Link href={"/user/123/profile/678"}>Go userId Page</Link>
       <Link href={"/product/0909090"}> Go Product Id Page</Link>
       <Link href={"/docs/router/hello"}>Go to docs</Link>
-     
+      <Link href={"/sign-in"}>Go to Sign In</Link>
+      <Link href={"/sign-up"}>Go to Sign Up</Link>
     </View>
   );
 }

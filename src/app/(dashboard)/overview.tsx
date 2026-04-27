@@ -1,14 +1,14 @@
 import { StyleSheet, Text, View } from 'react-native'
 import React from 'react'
 
-const AboutScreen = () => {
+const OverviewScreen = () => {
   return (
     <View>
-      <Text>AboutScreen</Text>
+      <Text>OverviewScreen</Text>
     </View>
   )
 }
 
-export default AboutScreen
+export default OverviewScreen
 
 const styles = StyleSheet.create({})
